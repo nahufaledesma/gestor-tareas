@@ -1,0 +1,129 @@
+:root {
+  --fondo: #0f172a;
+  --tarjeta: #1e293b;
+  --texto: #e2e8f0;
+  --texto-suave: #94a3b8;
+  --acento: #a78bfa;
+  --peligro: #f87171;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.app {
+  width: 100%;
+  max-width: 520px;
+  background: var(--tarjeta);
+  border-radius: 16px;
+  padding: 2rem;
+  align-self: flex-start;
+}
+
+h1 {
+  text-align: center;
+  color: var(--acento);
+  margin-bottom: 1.5rem;
+}
+
+#form-tarea {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+#input-tarea {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--texto-suave);
+  background: var(--fondo);
+  color: var(--texto);
+  font-size: 1rem;
+}
+
+#input-tarea:focus {
+  outline: 2px solid var(--acento);
+}
+
+button {
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+#form-tarea button {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--acento);
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.filtros {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filtro {
+  flex: 1;
+  padding: 0.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--acento);
+  background: transparent;
+  color: var(--texto);
+}
+
+.filtro.activo {
+  background: var(--acento);
+  color: #0f172a;
+  font-weight: 600;
+}
+
+#lista-tareas {
+  list-style: none;
+}
+
+#lista-tareas li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--fondo);
+}
+
+#lista-tareas li span {
+  flex: 1;
+}
+
+#lista-tareas li.completada span {
+  text-decoration: line-through;
+  color: var(--texto-suave);
+}
+
+.btn-eliminar {
+  background: transparent;
+  border: none;
+  color: var(--peligro);
+  font-size: 1.1rem;
+}
+
+#contador {
+  margin-top: 1rem;
+  text-align: center;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
